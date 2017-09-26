@@ -1,6 +1,6 @@
 # ServiceNow
 
-***ServiceNow is a leader in the service management industry. Sapho’s integration with ServiceNow focuses on IT incident management.***
+**ServiceNow is a leader in the service management industry. Sapho’s integration with ServiceNow focuses on IT incident management.**
 
 So whether you’re a member of the service desk itself or an end user following up on your own reported issues, we’re sure you’ll appreciate how Sapho helps streamline the process while keeping you up-to-date on any developments.
 
