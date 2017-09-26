@@ -8,13 +8,13 @@ Sapho's integration with ServiceNow provides several levels of integration. Micr
 
 ## Micro Apps
 
-### Submit
+### ServiceNow Submit
   - Enables to create an incident, problem and change requests
 
-### Approve
+### ServiceNow Approve
   - Provides searchable and filterable (by task type) lists of pending and reviewed requests where current user is set as approver
 
-### Task Lookup
+### ServiceNow Task Lookup
  - Provides searchable and filterable (by priority) list of incidents, problems and change requests opened by user
 
 ### My Assignments
