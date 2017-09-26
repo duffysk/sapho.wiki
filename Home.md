@@ -6,6 +6,7 @@ So whether you’re a member of the service desk itself or an end user following
 
 Sapho's integration with ServiceNow provides several levels of integration. Micro Apps - simple, single purpose applications, Events notifications and Write back actions.
 
+Imagine, you want to Submit incidents in your organization, you want to approve or reject Change requests. You can do it easily with Sapho platform and Micro Apps it offers.
 
 ## Micro Apps
 
