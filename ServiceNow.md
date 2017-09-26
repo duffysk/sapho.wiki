@@ -21,7 +21,7 @@ Sapho's integration with ServiceNow provides several levels of integration. Micr
   - Provides searchable and filterable (by priority) lists of active incidents, problems, change requests and other task types such as service catalog tasks etc. which are assigned to user
   - Provides Task detail pages and user details
 
-### Metrics
+### ServiceNow Metrics
 - Provides simple ServiceNow statistics for various categories
 
 - **Incidents**
