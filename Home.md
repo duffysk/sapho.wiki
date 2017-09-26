@@ -6,6 +6,8 @@ So whether you’re a member of the service desk itself or an end user following
 
 Sapho's integration with ServiceNow provides several levels of integration. Micro Apps - simple, single purpose applications, Events notifications and Write back actions.
 
+
+``
 ## Micro Apps
 
 ### Submit
@@ -35,6 +37,8 @@ Sapho's integration with ServiceNow provides several levels of integration. Micr
     - Change Requests by Requester
     - Change Requests per month Open/Closed
 
+
+
 ## Events Notifications
 User will be notified if any of listed events will occur
 
@@ -50,6 +54,7 @@ User will be notified if any of listed events will occur
   - Problem state change
   - Change Request state change
   
+
 
 ## Write Back Actions
 User is able to run listed actions that will change ServiceNow Incidents, Problems or Change requests
