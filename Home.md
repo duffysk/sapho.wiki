@@ -4,6 +4,8 @@ ServiceNow is a leader in the service management industry. Sapho’s integration
 
 So whether you’re a member of the service desk itself or an end user following up on your own reported issues, we’re sure you’ll appreciate how Sapho helps streamline the process while keeping you up-to-date on any developments.
 
+Sapho's integration with ServiceNow provides several levels of integration. Micro Apps - simple, single purpose applications, Events notifications and Write back actions.
+
 ## Micro Apps
 
 ### Approve
