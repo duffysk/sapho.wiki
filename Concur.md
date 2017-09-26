@@ -21,12 +21,15 @@ The integration between Sapho and Concur lets managers to stay on top of their e
 - Provides simple Concur statistics like Overall Spendings over time and Spendings per categories
 
 ## Events Notifications
+User will be notified if any of listed events will occur
+
 - New Report(s) to Approve
 - Report(s) Approval Reminder
 - Report Status Update
 
 ## Write Back Actions
-- On Behalf write-backs are supported by setting the "Approver Email" parameter to User Email (session variable)
+User is able to run listed actions that will change state of Concur Reports. On Behalf write-backs are supported by setting the "Approver Email" parameter to User Email (session variable)
+
 - Approve Report
 - Send Back Report
 
