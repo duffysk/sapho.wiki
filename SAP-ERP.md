@@ -49,6 +49,6 @@ User will be notified if any of listed events will occur
 User is able to run listed actions that will change SAP ERP....
 
 - Create Absence
-- Approve Trip
+- Approve Employee Trip
 - Set Trip On Hold
 - Release Purchase Order
